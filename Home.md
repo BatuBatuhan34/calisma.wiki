@@ -1,23 +1,24 @@
 ########## Welcome to the calisma wiki! ##########
-#\t tab atar
-#\n alt satıra geçer
-#print("asdasd")
-#type() #içine değer gönderiyoruz bize ne olduğunu söylüyor int mi float mı string mi
-#print içine yazılan parametreler#
-#print(30,35,sep="/") #herbir parametrenin arasına boşluk yerine slash at dedik
-#print(30,35,sep="\n") #herbir parametreyi altalta yazdık
-#print(06,04,22,sep="/") #tarih yazarken kullanılabilir
-#print(*"Python") #herbir karakteri ayırarak yazar
-#print(*"Python",sep"/") #hem boşluk hem de boşluğa slash atar
-#formatlama kullanmak
-#"{}{}{}".format(3.14,5.25,8.14) #süslü parantezlerin içinde format içine yazılan değerleri atacak
-#print("{}+{}nin toplamı {}dir".format(a,b,a+b)) #birinci index birinci süslüye ikinci index ikinci süslünün içine yazılır.
-#"{:.2f}{:.2f}{:.3f}".format(3.1465,3.1465,3.1465) #:.2f demek 2 decimal yaz :.3f virgülden sonra 3 decimal yaz.
-#pyformat.info sitesini kullan bütün format yazım şekillerini gösteriyor.
+
+# \t tab atar
+# \n alt satıra geçer
+# print("asdasd")
+# type() #içine değer gönderiyoruz bize ne olduğunu söylüyor int mi float mı string mi
+# print içine yazılan parametreler#
+# print(30,35,sep="/") #herbir parametrenin arasına boşluk yerine slash at dedik
+# print(30,35,sep="\n") #herbir parametreyi altalta yazdık
+# print(06,04,22,sep="/") #tarih yazarken kullanılabilir
+# print(*"Python") #herbir karakteri ayırarak yazar
+# print(*"Python",sep"/") #hem boşluk hem de boşluğa slash atar
+# formatlama kullanmak
+# "{}{}{}".format(3.14,5.25,8.14) #süslü parantezlerin içinde format içine yazılan değerleri atacak
+# print("{}+{}nin toplamı {}dir".format(a,b,a+b)) #birinci index birinci süslüye ikinci index ikinci süslünün içine yazılır.
+# "{:.2f}{:.2f}{:.3f}".format(3.1465,3.1465,3.1465) #:.2f demek 2 decimal yaz :.3f virgülden sonra 3 decimal yaz.
+# pyformat.info sitesini kullan bütün format yazım şekillerini gösteriyor.
 
 #########liste veri tipi hakkında bilgiler#########
 
-#liste =[3,4,5,"elma",6,7,8] #list köşeli parantez ile kullanılır 
+# liste =[3,4,5,"elma",6,7,8] #list köşeli parantez ile kullanılır 
 # liste diye bir değişken tanımlayarak başlıyoruz =[] ile tanımlamayı tamamlıyoruz
 # string ,float,integer gibi bir çok tipte veriyi listeye alabiliyoruz.
 # len(liste) listenin uzunluğunu veriyor.
@@ -28,10 +29,10 @@
 # liste[::-1] listeyi sondan başa diz ve göster.
 # liste1 = birşeyler liste2= birşeyler tanımladık bunları toplayabiliriz önce 1. sonra 2.yi birbirini arka arkaya ekler bize verir.
 # listeler direkt olarak değiştirilebilir.
-#a= "murat"
-#a[1] ="p" 1. karakteri p ile değiştir dersek python buna izin vermez 
-#liste2 = [2,3,4]
-#liste2[1]= 10 dersek #1. elemanı 10 ile değiştirir.
+# a= "murat"
+# a[1] ="p" 1. karakteri p ile değiştir dersek python buna izin vermez 
+# liste2 = [2,3,4]
+# liste2[1]= 10 dersek #1. elemanı 10 ile değiştirir.
 # liste =[1,2,3,4,5]
 # liste[:2] = [10,11] dersek 2. elemana kadar olan değerleri 10,11 ile değiştirir.
 # listelerde bir çok metod vardır mesela .append .pop gibi 
@@ -49,8 +50,8 @@
 
 ###### demetler = tuple #########
 
-#demet = (1,2,3,4,5,6,7)
-#type(demet) dersek python bize tuple diyecek
+# demet = (1,2,3,4,5,6,7)
+# type(demet) dersek python bize tuple diyecek
 # demetlerin sadece 2 fonksiyonu vardır liste gibi dilediğimiz şekilde değiştirme yapamayız.
 # count fonksiyonu var 
 # demet2.count() parantez içine ne verirsek demetin içinde kaç defa geçtiğini bize söyler.
@@ -68,7 +69,7 @@
 # sözlük1["bir"] şeklinde yazarak anahtar aratabiliriz
 # sözlük1["beş"] = 5 ,sözlüğümüze beş anahtar kelimesini 5 diye tanımlayarak ekleme metodu bu şekilde.
 # sözlüklerde indexlere erişmiyoruz anahtar kelimelere ulaşıyoruz bu yüzden beş diye tanımladığımız 
-#değer başa eklenmiş sona eklenmiş bir önemi yok
+# değer başa eklenmiş sona eklenmiş bir önemi yok
 # sözlük1["beş"]=10 , yaparsak önceden "beş":5ti artık 10 olacak
 # sözlük1["beş"] += 1 , en son beş ile tanımlanan değere 1 ekleme komutu.
 # sözlük içinde index içinde değerlere ulaşmak için a["ssayılar"]["iki"]["asal"] gibi iç içe ilerleyebiliriz.
@@ -82,10 +83,10 @@
 
 # input("lütfen bir sayı giriniz:") ekrana bu yazı çıkacak ve bizden girdi bekleyecek.
 # ama üsttekli şekilde girilen sayıya bir değer atamadığımız için input fonksiyonu bir işimize yaramaz
-#girilen değer bir şeye tanımlanmalı bu şekilde kullanabiliriz.
-#a=input("lütfen bir sayı giriniz:") gibi
+# girilen değer bir şeye tanımlanmalı bu şekilde kullanabiliriz.
+# a=input("lütfen bir sayı giriniz:") gibi
 # a=int(input("lütfen bir sayı giriniz:")) diye girersek girilen sayı değeri string olarak çıktı vermeyecek
-#int(input()) tanımladığımız için girilen değer ve çıktı integer olmak zorunda. Alfabetik karakterler girilirse hata verir.
+# int(input()) tanımladığımız için girilen değer ve çıktı integer olmak zorunda. Alfabetik karakterler girilirse hata verir.
 
 # try:
 #       a=a=int(input("a:"))
