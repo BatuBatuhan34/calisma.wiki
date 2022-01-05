@@ -1,4 +1,4 @@
-Welcome to the calisma wiki!
+########## Welcome to the calisma wiki! ##########
 #\t tab atar
 #\n alt satıra geçer
 #print("asdasd")
